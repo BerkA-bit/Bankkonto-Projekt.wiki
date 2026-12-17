@@ -9,3 +9,6 @@ Heute gab es eine erste Einführung in GitHub. Ich habe mich endlich auf ein Pro
 
 ## 10.12.2026:
 Ich habe einige neue ToDos erstellt. Das Hauptziel ist nun ein erstes Menü für das Bankkonto zu erstellen. Dieses soll Textbasiert sein.
+
+##17.12.2026:
+Erste versuche ein Menü zu erstellen sind geglückt aber es mangelt am Verständnis. Weihnachtferien werden sich als Lustig herausstellen. 
